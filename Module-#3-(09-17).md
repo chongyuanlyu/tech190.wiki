@@ -1,0 +1,1 @@
+This week, I finished watching the tutorial videos and learned how to add elements to my game, use programming to make them move, and incorporate physics effects; although it was difficult and I ran into plenty of trouble, I managed to complete it in the end.
