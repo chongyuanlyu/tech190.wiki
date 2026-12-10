@@ -1,0 +1,1 @@
+Today I showcased my game in class; after the lesson, I created the visuals for my main character and ensured that the character’s appearance remains correct while running.
